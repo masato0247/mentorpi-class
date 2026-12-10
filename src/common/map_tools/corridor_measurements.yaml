@@ -1,0 +1,35 @@
+# 廊下の評価箇所（make_corridor.py で自動生成。寸法は make_corridor.py で直す）
+# point: 測り始める点 [m]（スタート地点が原点）、direction: 測る向き、truth: 正解 [m]
+measurements:
+  - name: width_gap_1   # 柱と柱の間の廊下の幅（突き当たりから 1.95 m）
+    point: [1.45, 0.0]
+    direction: y
+    truth: 1.38
+  - name: width_gap_2   # 柱と柱の間の廊下の幅（突き当たりから 5.97 m）
+    point: [5.47, 0.0]
+    direction: y
+    truth: 1.38
+  - name: width_gap_3   # 柱と柱の間の廊下の幅（突き当たりから 9.99 m）
+    point: [9.49, 0.0]
+    direction: y
+    truth: 1.38
+  - name: width_gap_4   # 柱と柱の間の廊下の幅（突き当たりから 14.01 m）
+    point: [13.51, 0.0]
+    direction: y
+    truth: 1.38
+  - name: width_pillar_1   # 柱のところの廊下の幅（突き当たりから 3.96 m）
+    point: [3.46, 0.0]
+    direction: y
+    truth: 1.2
+  - name: width_pillar_2   # 柱のところの廊下の幅（突き当たりから 7.98 m）
+    point: [7.48, 0.0]
+    direction: y
+    truth: 1.2
+  - name: width_pillar_3   # 柱のところの廊下の幅（突き当たりから 12.00 m）
+    point: [11.5, 0.0]
+    direction: y
+    truth: 1.2
+  - name: width_pillar_4   # 柱のところの廊下の幅（突き当たりから 16.02 m）
+    point: [15.52, 0.0]
+    direction: y
+    truth: 1.2
