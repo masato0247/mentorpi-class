@@ -13,4 +13,4 @@ B:   # STL-19P（仕様書の値をもとにした仮の値）
   samples: 500
   range_min: 0.03
   range_max: 12.0
-  noise_stddev: 0.02
+  noise_stddev: 0.002
